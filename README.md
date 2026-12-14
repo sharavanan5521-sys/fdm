@@ -112,7 +112,7 @@ testimonials, contact`). Common gotchas:
   menu **and** the footer "Quick Links" in **every** page.
 - Changing the WhatsApp number or footer contact info → find-and-replace across
   all pages (the number `60124883300` appears many times).
-- The promo poster (`assets/promo-poster.jpg`) is referenced on every page via
+- The promo poster (`assets/promo-poster-penang.jpg`) is referenced on every page via
   the announcement capsule.
 
 A tip: use your editor's "Find in Files" (search the whole project) rather than
@@ -145,7 +145,7 @@ it's safe on pages that don't have a given component.
 
 | I want to…                                   | Where to go                                                                 |
 |----------------------------------------------|-----------------------------------------------------------------------------|
-| **Replace the promo poster**                 | Overwrite `assets/promo-poster.jpg` keeping the **same filename** — it updates everywhere automatically. See the big comment block in `events.html`. |
+| **Replace the promo poster**                 | Add the new poster to `assets/` and update the `src` in each page (search the old filename) — it updates everywhere automatically. See the big comment block in `events.html`. |
 | **Change the featured event** (title/date/venue) | `events.html` → the `★ EDIT THE CURRENT EVENT HERE ★` section, **and** keep the `Schema.org JSON-LD` in that page's `<head>` in sync. |
 | **Update the announcement capsule** text     | The `<div class="cap ...">` block near the bottom of each page (duplicated — see §5). |
 | **Add a team member / faculty**              | `team.html`; headshots go in `assets/trainners/`.                          |
@@ -183,20 +183,14 @@ it's safe on pages that don't have a given component.
 
 ## 10. Deployment
 
-The site is hosted on **GitHub Pages** and served on the custom domain
-**`freedomdiscovery.net`**.
+The live site is on **Hostinger shared hosting**, not GitHub Pages. Pushing to
+`main` does **not** publish it — upload the changed files to the host. `.htaccess`
+(security headers, CSP, caching, compression) is read by the server, so upload it too.
+No third-party CSS/fonts are loaded; if you add one, allow its domain in the CSP.
 
-- **Pushing to the `main` branch publishes the site** (GitHub Pages builds from
-  `main`). Allow a minute or two for changes to go live.
-- The custom domain is configured in the repo's **Settings → Pages**. If you
-  add a `CNAME` file or change the domain, do it there.
-- Always test locally (see §4) before pushing.
-
-> The repo currently has several stale feature branches. **`main` is the source
-> of truth / production branch.** Prefer making changes on a short-lived branch
-> and merging into `main` via PR.
-
----
+To update Font Awesome: `npm pack @fortawesome/fontawesome-free@<ver>`, then copy
+`fontawesome.min.css` + `solid.min.css` + `brands.min.css` (concatenated) to
+`css/fa.min.css` and the two `.woff2` files to `webfonts/`.
 
 ## 11. Quick start for a new developer
 
