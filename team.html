@@ -26,11 +26,10 @@
 
     <link rel="icon" type="image/png" href="assets/logo.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" data-async-css>
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
+    <link rel="preload" href="fonts/Poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/fa.min.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/team.css">
 
@@ -236,7 +235,7 @@
                 <div class="lead-grid">
                     <div class="reveal">
                         <div class="lead-photo-card">
-                            <img src="assets/Nan 2025.png" alt="Coach Nan">
+                            <img src="assets/coach-nan-2025.webp" alt="Coach Nan">
                             <div class="lead-nametag">
                                 <h3>Coach Nan</h3>
                                 <p>Founder &amp; Principal Consultant</p>
@@ -302,7 +301,7 @@
 
                         <div class="faculty-card">
                             <div class="fac-top">
-                                <div class="fac-avatar"><img src="assets/trainners/coach-sham.png" alt="Shamani Paramanathan @ Coach Sham" loading="lazy" decoding="async"></div>
+                                <div class="fac-avatar"><img src="assets/trainners/coach-sham.webp" alt="Shamani Paramanathan @ Coach Sham" loading="lazy" decoding="async"></div>
                                 <div class="fac-id">
                                     <h4>Shamani Paramanathan @ Coach Sham</h4>
                                     <div class="fac-role">Master Life Coach, Trainer &amp; Mentor</div>
@@ -318,7 +317,7 @@
 
                         <div class="faculty-card">
                             <div class="fac-top">
-                                <div class="fac-avatar"><img src="assets/trainners/loo-ai-rene.png" alt="Loo Ai Rene" loading="lazy" decoding="async"></div>
+                                <div class="fac-avatar"><img src="assets/trainners/loo-ai-rene.webp" alt="Loo Ai Rene" loading="lazy" decoding="async"></div>
                                 <div class="fac-id">
                                     <h4>Loo Ai Rene</h4>
                                     <div class="fac-role">Life &amp; Executive Coach (CPC)</div>
@@ -334,7 +333,7 @@
 
                         <div class="faculty-card">
                             <div class="fac-top">
-                                <div class="fac-avatar"><img src="assets/trainners/param.png" alt="Paramasivam Mutusamy @ Param" loading="lazy" decoding="async"></div>
+                                <div class="fac-avatar"><img src="assets/trainners/param.webp" alt="Paramasivam Mutusamy @ Param" loading="lazy" decoding="async"></div>
                                 <div class="fac-id">
                                     <h4>Paramasivam Mutusamy @ Param</h4>
                                     <div class="fac-role">AI Transformation Strategist &amp; Digital Marketing Consultant</div>
@@ -366,7 +365,7 @@
 
                         <div class="faculty-card">
                             <div class="fac-top">
-                                <div class="fac-avatar"><img src="assets/trainners/razak.png" alt="Razak Bin Majid" loading="lazy" decoding="async"></div>
+                                <div class="fac-avatar"><img src="assets/trainners/razak.webp" alt="Razak Bin Majid" loading="lazy" decoding="async"></div>
                                 <div class="fac-id">
                                     <h4>Razak Bin Majid</h4>
                                     <div class="fac-role">Safety, Health &amp; Environmental Specialist</div>
@@ -382,7 +381,7 @@
 
                         <div class="faculty-card">
                             <div class="fac-top">
-                                <div class="fac-avatar"><img src="assets/trainners/nitya.png" alt="Nittiya Priya Vasuthevan" loading="lazy" decoding="async"></div>
+                                <div class="fac-avatar"><img src="assets/trainners/nitya.webp" alt="Nittiya Priya Vasuthevan" loading="lazy" decoding="async"></div>
                                 <div class="fac-id">
                                     <h4>Nittiya Priya Vasuthevan</h4>
                                     <div class="fac-role">Cyber Security &amp; IT Trainer</div>
@@ -398,7 +397,7 @@
 
                         <div class="faculty-card">
                             <div class="fac-top">
-                                <div class="fac-avatar"><img src="assets/trainners/syed.png" alt="Syed Nazar Bin Syed Taha" loading="lazy" decoding="async"></div>
+                                <div class="fac-avatar"><img src="assets/trainners/syed.webp" alt="Syed Nazar Bin Syed Taha" loading="lazy" decoding="async"></div>
                                 <div class="fac-id">
                                     <h4>Syed Nazar Bin Syed Taha</h4>
                                     <div class="fac-role">Training Consultant &amp; Facilitator</div>
@@ -513,26 +512,14 @@
                 <i class="fas fa-xmark"></i>
             </button>
             <div class="cap-deck">
-                <!-- Card 1 — EMSM Petaling Jaya promo poster -->
-                <div class="cap-slide" data-expires="2026-11-03">
+                <!-- Card 1 — EMSM Penang promo poster -->
+                <div class="cap-slide" data-expires="2027-01-21">
                     <button class="cap-poster-btn" type="button" aria-label="Enlarge poster">
-                        <img src="assets/promo-poster.jpg" alt="Essential Manager Skills Masterclass — 2 &amp; 3 Nov 2026, Armada Hotel, Petaling Jaya" class="cap-poster" loading="lazy" decoding="async">
+                        <img src="assets/promo-poster-penang.jpg" alt="Essential Manager Skills Masterclass — 20 &amp; 21 Jan 2027, The Light Hotel, Seberang Jaya, Penang" class="cap-poster" loading="lazy" decoding="async">
                         <span class="cap-zoom-hint"><i class="fas fa-magnifying-glass-plus"></i> Tap to enlarge</span>
                     </button>
                     <a class="cap-action"
-                       href="https://wa.me/60124883300?text=Hi%2C%20I%27d%20like%20to%20register%20for%20the%20Essential%20Manager%20Skills%20Masterclass%20in%20Petaling%20Jaya%20%282%20%26%203%20Nov%202026%29."
-                       target="_blank" rel="noopener noreferrer">
-                        Register / Enquire Now <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <!-- Card 2 — EMSM Kota Kinabalu promo poster -->
-                <div class="cap-slide" data-expires="2026-11-24">
-                    <button class="cap-poster-btn" type="button" aria-label="Enlarge poster">
-                        <img src="assets/promo-poster-2.jpg" alt="Essential Manager Skills Masterclass — 23 &amp; 24 Nov 2026, Horizon Hotel, Kota Kinabalu, Sabah" class="cap-poster" loading="lazy" decoding="async">
-                        <span class="cap-zoom-hint"><i class="fas fa-magnifying-glass-plus"></i> Tap to enlarge</span>
-                    </button>
-                    <a class="cap-action"
-                       href="https://wa.me/60124883300?text=Hi%2C%20I%27d%20like%20to%20register%20for%20the%20Essential%20Manager%20Skills%20Masterclass%20in%20Kota%20Kinabalu%20%2823%20%26%2024%20Nov%202026%29."
+                       href="https://wa.me/60124883300?text=Hi%2C%20I%27d%20like%20to%20register%20for%20the%20Essential%20Manager%20Skills%20Masterclass%20in%20Penang%20%2820%20%26%2021%20Jan%202027%29."
                        target="_blank" rel="noopener noreferrer">
                         Register / Enquire Now <i class="fas fa-arrow-right"></i>
                     </a>
